@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+venv
+env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+results/
+
+# Test outputs
+test_output/
+*.bam
+*.bam.bai
+*.tsv.gz
+methylation_sites/
+basecalled_bams/
+
+# Logs
+*.log
+methylation_extraction.log
+
+# Upstream repos (cloned, not part of this project)
+upstream/
+
+# Local testing
+local_test/
+tmp/
+
+# Sample/test data
+test_data/
+*.fasta
+*.fa
+*.fastq
+*.fq
+
+# Large files
+*.tar.gz
+*.zip
