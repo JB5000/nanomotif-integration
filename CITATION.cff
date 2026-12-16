@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "nanomotif-integration"
+message: "Please cite this repository as:"
+authors:
+  - family-names: "Bentes"
+    given-names: "João"
+abstract: "Methylation site extraction and integration helpers for nf-core/mag workflows."
+repository-code: "https://github.com/JB5000/nanomotif-integration"
